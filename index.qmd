@@ -1,0 +1,90 @@
+---
+author: "Zichen Tian"
+title: "Immigration and neighbourhoods in Hong Kong"
+---
+
+![](assets/homepage.png){fig-alt="People stepping off an escalator" width=596px fig-align="center"}
+
+## Introduction
+
+In [May 2024](https://www.info.gov.hk/gia/general/202405/07/P2024050700266.htm), the Hong Kong government reported that more than 50,000 people had come to the city through the Top Talent Pass Scheme. By [the end of 2025](#ref-14), the cumulative count had passed 100,000. Over that same period, the number of applications approved each year was falling. How could both be true? [@draft]
+
+The first part of this project follows a decade of visa approvals. The second looks at a question that matters once someone arrives. What kind of neighbourhood might they call home? I compared housing and income across 452 areas using the 2021 census. It gives a picture of the city before the scheme began, so it cannot tell us where those particular arrivals settled. [@draft]
+
+## Audience
+
+This project is for people considering studying or working in Hong Kong and for advisers who help them compare admission routes. 
+
+## Research Questions
+
+1. How did annual approvals change under the Admission Scheme for Mainland Talents and Professionals and the General Employment Policy between 2016 and 2025? How did the share in the lowest monthly pay band change?
+2. From 2023 to 2025, how did the number of Top Talent Pass Scheme approvals and the share attributed to mainland China change? [@draft]
+3. How did income and housing differ between groups of areas with similar shares of residents who had lived outside Hong Kong five years earlier?
+4. How accurately could neighbourhood characteristics predict median monthly household income in four districts held out for testing?
+5. How well could the models identify areas where the share of residents who had lived outside Hong Kong five years earlier exceeded the training median of 3.73%?
+6. Which dominant housing type was hardest to identify using demographic and income data alone? 
+
+## Literature Review
+
+### What can approval figures tell us?
+
+[Wen and Han (2025)](#ref-7) traced changes in talent policy across the Greater Bay Area from 2019 to 2023. [Lee (2025)](#ref-8) found that Hong Kong residents’ support for skilled immigration depended on the circumstances. These studies examine policy and public opinion. My first two questions focus on what the Immigration Department counted each year. An approved application tells us little about how long someone stayed. [@draft]
+
+The distinction matters for graduates. [Cai (2025)](#ref-6) examined where mainland students intended to live after graduation. In interviews with 30 graduates, [Chan and Chen (2024)](#ref-5) found that limited Cantonese proficiency and weak local connections could continue to affect working life after university. The approval tables record neither those experiences nor graduates’ eventual destinations. 
+
+### Why compare neighbourhoods with similar mobility levels?
+
+[Wong and Wan (2024)](#ref-1) used census surveys from 1991 to 2016 to examine income inequality both within and between groups. A [Hong Kong Baptist University report (2025)](#ref-2) found that income and labour force participation varied with length of residence among mainland immigrants. This helps explain why I keep birthplace and previous residence separate. Someone born in mainland China may have lived in Hong Kong for decades, while a Hong Kong-born resident may have recently returned. 
+
+[Li (2024)](#ref-3) examined everyday contact between skilled mainland professionals and local residents. [Lai (2026)](#ref-4) interviewed 26 migrants about how housing insecurity affected their work. The census gives me a different view of housing. I can compare the kinds of homes people live in across neighbourhoods, though I cannot tell how secure any one household feels. 
+
+### Housing costs and living space
+
+[Leung, Yiu and Lai (2022)](#ref-9) studied low-income tenants in Hong Kong’s subdivided units. They found that households had little room to adjust the size or quality of their accommodation when income changed. A household may keep its rent down by accepting less space. A rent-to-income ratio alone can miss that trade-off. The study concerns a particular rental market, so I cannot assume that all newcomers face the same constraints. [@draft]
+
+The [2021 census](#ref-10) gives a broader benchmark. Among households renting an entire private residential flat, the median monthly rent was HK$12,000 and the median rent-to-income ratio was 31.5%. To understand more recent changes, I compare [new private rents](#ref-11) with [employee wages in 2023–24](#ref-12) and [2024–25](#ref-13) in the report. Neither series isolates recent arrivals. [@draft]
+
+*I used [ChatGPT](https://chatgpt.com/) (2026) to help find and summarise the housing literature, compare rent and wage figures, and draft this section.* [@draft]
+
+## Data Sources and Analysis
+
+The [Immigration Department tables](technical-details/data-collection/DSAN_5000_final_data_collection.ipynb) cover 2016–2025. The [2021 Population Census](https://data.gov.hk/en-data/dataset/hk-censtatd-census_geo-2021-population-census-by-dcca) covers 452 constituency areas and predates the Top Talent Pass Scheme. The two sources cannot be linked to identify where successful applicants settled. [Read the findings](report/report.qmd). 
+
+## About Me
+
+I’m Zichen (Semir) Tian. I studied broadcast journalism at Penn State, with a minor in sociology. I’m now studying Data Science and Analytics at Georgetown University.  Before Georgetown, I used work as a quality assurance for a shipping management company in Hong Kong. My long term goal is become a expert business / strategy analyst in transportation sector by using data driven-tools. 
+
+Outside of school, I love driving, I usually rent differnt type of cars for test drive to check the quality and performance. 
+
+![](assets/about-me-driving.jpg){fig-alt="Zichen Tian driving" width=55% fig-align="center"}
+
+## References
+1. [Wong, M. Y. H. & Wan, K.-M.]{#ref-1} [Group-Based Income Inequality in Hong Kong: An Analysis of Mainland Chinese Immigrants](https://doi.org/10.1177/00219096221123749). *Journal of Asian and African Studies*, **59**(3), 895–915 (2024).
+
+2. [Hong Kong Baptist University, Centre for Sustainable Development Studies.]{#ref-2} [A Study of the Socio-Economic Status of Mainland Immigrants in Hong Kong: Changes Since the Pandemic Outbreak](https://csds.hkbu.edu.hk/content/dam/busd-research-center/csds-reports-publication/soco-report/SoCO_Report_Final_Mar_copyedited.pdf). Research report commissioned by the Society for Community Organization (2025).
+
+3. [Li, Y.-T.]{#ref-3} [Integration Based on Socio-economic Status? Everyday Interactions and Boundary (Un)making Between Mainland Skilled Professionals and Locals in Hong Kong](https://doi.org/10.1177/01979183231171553). *International Migration Review*, **58**(3), 1410–1433 (2024).
+
+4. [Lai, C. Y.]{#ref-4} [Examining double precarity from the narratives of immigrants in Hong Kong—a qualitative study](https://doi.org/10.1177/01171968261505900). *Asian and Pacific Migration Journal*. Advance online publication (2026).
+
+5. [Chan, K. W. A. & Chen, X.]{#ref-5} [Study-to-work transitions of students-turned-migrants: Ongoing struggles of mainland Chinese graduates in Hong Kong](https://doi.org/10.1007/s10734-023-01114-9). *Higher Education*, **88**, 243–258 (2024).
+
+6. [Cai, R.]{#ref-6} [Migration intentions of mainland Chinese students pursuing higher education in Hong Kong](https://doi.org/10.1108/HEED-11-2024-0055). *Higher Education Evaluation and Development*, **19**(1), 38–53 (2025).
+
+7. [Wen, J. & Han, H.]{#ref-7} [Evolution of talent policies in Guangdong-Hong Kong-Macao greater bay area: An LDA thematic model approach](https://doi.org/10.1371/journal.pone.0336580). *PLOS ONE*, **20**(12), e0336580 (2025).
+
+8. [Lee, S.-Y.]{#ref-8} [Here for good? The unique nature of public attitudes toward highly skilled immigrants in Hong Kong](https://doi.org/10.1080/1369183X.2024.2380803). *Journal of Ethnic and Migration Studies*, **51**(3), 655–675 (2025).
+
+9. [Leung, K. M., Yiu, C. Y. & Lai, K.-K.]{#ref-9} [Responsiveness of sub-divided unit tenants’ housing consumption to income](https://doi.org/10.1080/02673037.2020.1803799). *Housing Studies*, **37**(1) (2022).
+
+10. [Census and Statistics Department.]{#ref-10} [2021 Population Census, Main Results](https://www.censtatd.gov.hk/en/data/stat_report/product/B1120109/att/B11201092021XXXXB0100.pdf#page=42). Housing characteristics.
+
+11. [Census and Statistics Department.]{#ref-11} [Hong Kong Monthly Digest of Statistics, April 2026](https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022026MM04B0100.pdf#page=159). Table 8.12, rental indices of fresh lettings.
+
+12. [Census and Statistics Department.]{#ref-12} [2024 Annual Earnings and Hours Survey](https://www.info.gov.hk/gia/general/202503/24/P2025032400381.htm). 24 March 2025.
+
+13. [Census and Statistics Department.]{#ref-13} [2025 Annual Earnings and Hours Survey](https://www.info.gov.hk/gia/general/202603/23/P2026032300370.htm). 23 March 2026.
+
+14. [Hong Kong Government.]{#ref-14} [Employment situation of talents coming to Hong Kong for development](https://www.info.gov.hk/gia/general/202612/02/P2026120200270p.htm). Legislative Council reply, 2 December 2026.
+
+15. [Census and Statistics Department.]{#ref-15} [2026 Population Census in progress](https://www.info.gov.hk/gia/general/202606/23/P2026062300306.htm). 23 June 2026.
