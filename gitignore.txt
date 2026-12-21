@@ -1,0 +1,14 @@
+data/
+raw/
+processed-data/
+outputs/
+_site/
+.quarto/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
+
+/.quarto/
+**/*.quarto_ipynb
+raw-data/
+.Rhistory
