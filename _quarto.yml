@@ -1,0 +1,50 @@
+project:
+  type: website
+  post-render: python3 link_notes.py
+  execute-dir: project
+  render:
+    - "*.qmd"
+    - "*.ipynb"
+    - "!xtra"
+
+website:
+  title: "DSAN-5000: Project"
+  favicon: "assets/gu-logo.png"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+
+      - href: report/report.qmd
+        text: Report
+      - text: "Technical details"
+        menu: 
+          - text: Data-collection
+            href: technical-details/data-collection/DSAN_5000_final_data_collection.ipynb 
+          - text: Data-cleaning
+            href: technical-details/data-cleaning/DSAN_5000_final_project_data_cleaning.ipynb 
+          - text: Exploratory Data Analysis
+            href: technical-details/eda/DSAN_5000_final_EDA.ipynb 
+          - text: Unsupervised Learning
+            href: technical-details/unsupervised-learning/DSAN_5000_final_unsupervised.ipynb 
+          - text: Supervised Learning
+            href: technical-details/supervised-learning/DSAN_5000_final_supervised.ipynb 
+          - text: Progress Log
+            href: technical-details/progress-log.qmd
+          - text: LLM usage Log
+            href: technical-details/llm-usage-log.qmd
+
+format:
+  html:
+    theme: cosmo
+    bibliography:   ./assets/references.bib
+    csl:  ./assets/nature.csl
+    toc: true
+    code-fold: true
+
+
+
+
+execute:
+  enabled: false
