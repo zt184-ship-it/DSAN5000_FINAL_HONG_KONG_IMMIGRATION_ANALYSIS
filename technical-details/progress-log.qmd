@@ -1,0 +1,35 @@
+---
+title: Progress log
+---
+
+## November 2026
+
+**5–10 November · Brainstorming**
+
+I explored possible project topics and narrowed my focus to migration, housing and employment in Hong Kong. I wanted to understand what the available data could tell me about newcomers from mainland China.
+
+**25 November · Literature search**
+
+I looked for studies on income differences, housing and the experiences of mainland graduates and professionals in Hong Kong. I used these readings to refine my research questions.
+
+## December 2026
+
+**9 December · Data collection and cleaning**
+
+I gathered Immigration Department tables and 2021 census records, standardised the tables and checked the annual totals across files.
+
+**15 December · Exploratory data analysis**
+
+I compared approval trends, industries, qualifications and salary bands across admission schemes. I also examined how housing and income varied across the 452 constituency areas.
+
+**17 December · Unsupervised learning**
+
+I explored neighbourhood similarities using PCA and t-SNE, then compared K-means, hierarchical clustering and DBSCAN. I looked more closely at two groups with similar mobility levels but different incomes.
+
+**18 December · Supervised learning**
+
+I worked on predicting household income, classifying mobility and identifying the dominant housing type. I used four districts to test how well the models performed in areas outside the training set.
+
+**19 December · Quarto website**
+
+I worked on the site layout, organised the five notebooks under Technical details and connected the main findings to the report.

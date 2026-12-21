@@ -1,0 +1,25 @@
+---
+title: LLM usage log
+---
+
+## Brainstorming
+
+I used ChatGPT mainly to talk through my ideas and work out which questions I could answer with the data I had. I was interested in what happens after someone from mainland China moves to Hong Kong. Can they find a place they can afford? Are they satisfied with their job and living conditions? Do they see themselves staying? [@draft]
+
+I asked ChatGPT how far I could take those questions using visa approvals and census data. One distinction that changed my approach was the difference between where someone was born and where they lived five years ago. A person born in mainland China may have lived in Hong Kong for decades. A Hong Kong resident returning from abroad can also appear in the second measure. I used previous residence to describe mobility at the neighbourhood level. [@draft]
+
+## My ideas and the limits of the data
+
+- **Commuting between Shenzhen and Hong Kong.** Growing up in Shenzhen and working in Hong Kong made me curious about the choice between renting near work and crossing the border. I wondered whether rising rents had encouraged more people to live in Shenzhen. I asked ChatGPT what evidence I would need to support that idea. The figures I had could not link a person’s rent, home address and commute, so I included it as a question for future research. [@draft]
+- **Life after arrival.** I wanted to explore whether newcomers were satisfied with life in Hong Kong. I asked for advice on using surveys and public social media posts. We discussed whose views might be missing online and how a model could misread Cantonese slang or sarcasm. I did not collect or classify social media posts for this project. [@draft]
+- **Timing.** I asked whether a newer census could help me study people who arrived under the Top Talent Pass Scheme. The 2021 census predates the scheme, and the 2026 results were still pending when I wrote the report. I kept the approval trends separate from the neighbourhood analysis. [@draft]
+
+## Writing and literature review
+
+I asked ChatGPT to check grammar, improve word choice and flag sentences that made stronger claims than the evidence supported. For example, I initially described wages as falling. After comparing the salary bands with official wage figures, I revised that claim to describe the share of approved jobs in the lowest pay band. [@draft]
+
+I also used it to find and summarise research on housing costs and migration, organise the literature review, and draft and revise parts of the report and notebook commentary. [@draft]
+
+## Code and Quarto
+
+I asked for help interpreting the clustering scores, confusion matrices and feature importance. A coding assistant helped write the API notebook, troubleshoot file paths, rerun the notebooks and check the results. It also helped adapt the Quarto template, prepare the website and export the report. [@draft]
