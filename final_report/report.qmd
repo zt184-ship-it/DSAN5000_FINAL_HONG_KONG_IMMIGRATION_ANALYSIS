@@ -1,0 +1,110 @@
+---
+title: "Similar mobility, different incomes"
+subtitle: "Visa approvals from 2016 to 2025 and a closer look at the 2021 census"
+author: Zichen Tian
+---
+
+## Yau Ma Tei North and Tung Chung Central
+
+In 2021, the median household in Tung Chung Central earned HK$54,000 a month. In Yau Ma Tei North, the figure was HK$23,140. The two areas looked much more alike on one census question. Five years earlier, 10.59% of Tung Chung Central residents and 9.00% of Yau Ma Tei North residents had lived outside Hong Kong. [@draft]
+
+### How unusual were these two places?
+
+I looked for other areas where roughly one in ten residents had lived outside Hong Kong five years earlier. Using a range of 9% to just under 11% gave me 35 areas, including both neighbourhoods above. Twelve had median monthly household incomes below HK$25,000. Another twelve were above HK$50,000. The contrast between Yau Ma Tei North and Tung Chung Central also shows up well beyond those two places. [@draft]
+
+I chose this narrow range to make the comparison easy to see. Unlike the grouping later in the report, this comparison uses only previous residence to select areas. Income plays no part in deciding which places make the cut. Each figure describes a whole neighbourhood, so the comparison cannot tell us what the people who moved there earned. [@draft]
+
+## Employment and talent scheme approvals
+
+Hong Kong’s Admission Scheme for Mainland Talents and Professionals recorded 10,404 approvals in 2016 and 26,714 in 2025. Over the same period, General Employment Policy approvals fell from 35,997 to 31,278. Both series dipped in 2020. The gap fell from 25,593 approvals to 4,564.
+
+Top Talent Pass Scheme approvals fell from 49,737 in 2023 to 31,508 in 2025, a decline of about 37%. The mainland share changed little, from 94.54% in 2023 to 95.01% in 2024 and 94.06% in 2025. The comparison starts in 2023 because the 2022 records cover only four days. Approvals alone cannot tell us how many people arrived or stayed. [@draft]
+
+### What changed after the first full year?
+
+The Top Talent Pass Scheme received 62,873 applications in 2023 and 35,705 in 2025. That is a 43% decline in applications, alongside the 37% drop in approvals. Someone looking only at the approval figures might conclude that the programme became harder to enter. The fall in submissions gives another reason to be cautious about that interpretation. An application filed late in one year may be decided the next, so dividing these annual totals would not give an applicant’s chance of success. [@draft]
+
+The two employment schemes tell a different story. In 2016, the General Employment Policy recorded about three and a half approvals for every one under the mainland professionals scheme. By 2025 that ratio was close to 1.2. For anyone advising jobseekers, the next question is which industries accounted for those approvals. Commerce and trade led the mainland professionals scheme in 2025, while nearly half of General Employment Policy approvals fell under “Others”. That broad category limits how precisely the two labour markets can be compared. [@draft]
+
+## Housing and income across 452 areas
+
+The 2021 census provides a picture of neighbourhoods before the Top Talent Pass Scheme began. I grouped 452 areas by seven characteristics, including income, education, housing and prior residence. The table averages each measure across areas, giving every area equal weight. 
+
+| Neighbourhood profile | Areas | Lived outside HK five years earlier | Mean of area median monthly incomes |
+|:---|---:|---:|---:|
+| Older population, mainly public rental | 167 | 2.50% | HK$21,171 |
+| Lower income, higher mobility | 57 | 9.58% | HK$23,832 |
+| Middle income | 155 | 3.88% | HK$33,260 |
+| Affluent, higher mobility | 73 | 9.03% | HK$62,138 |
+
+Source: [2021 Census neighbourhood analysis](../technical-details/unsupervised-learning/DSAN_5000_final_unsupervised.ipynb). 
+
+Look at the second and fourth rows. In both groups, over 90% of residents lived in private permanent housing on average. The gap in mobility was just 0.55 percentage points. The gap in monthly income was HK$38,306. 
+
+## Predictions for four districts
+
+I trained the models on 14 districts and tested them on 131 areas in Central and Western, Eastern, Kwun Tong and Sha Tin. The random forest missed median monthly household income by HK$4,727 on average. At the Peak, it predicted HK$88,988 against a census figure of HK$155,010. 
+
+In the training data, the median share of residents who had lived outside Hong Kong five years earlier was 3.73%. Logistic regression correctly identified which side of that threshold 113 of the 131 test areas fell on. 
+
+All three models had the lowest recall for subsidised ownership. Multinomial logistic regression correctly identified 62 of 66 areas where private permanent housing was most common. It struggled with subsidised ownership. Of 19 such areas, it classified five as private housing and four as public rental housing. 
+
+### Where the predictions were least reliable
+
+The size of the error at the Peak matters for interpreting the average. A shortfall of HK$66,022 is about fourteen times the model’s average absolute error. Someone planning a budget for a particular neighbourhood would be better served by checking its published median before relying on a citywide model. Even that median tells us little about the rent on a flat available today. [@draft]
+
+The housing results also depend on what counts as success. The model identified 62 of 66 private housing areas but only 10 of 19 subsidised ownership areas. The label records whichever housing category has the largest share. An area where two types are nearly tied receives a single label, just like an area dominated by one type. A useful follow-up would compare the full mix of homes in the places the model misclassified. [@draft]
+
+## Discussion
+
+### Arrivals and annual approvals tell different stories
+
+By the end of 2025, more than 100,000 people had arrived through the Top Talent Pass Scheme, according to the [government’s Legislative Council reply](../index.qmd#ref-14). That cumulative count includes arrivals from earlier years. Annual approvals fell over 2023–2025, even as approvals under the mainland professionals scheme rose each year from 19,757 to 25,344 to 26,714. These figures cannot establish that more people moved to Hong Kong every year or how many stayed. 
+
+### Who could afford a new lease?
+
+The [salary tables](../technical-details/eda/DSAN_5000_final_EDA.ipynb) show a change in the mix of approved jobs. Under the General Employment Policy, 19.49% of approvals fell below HK$20,000 per month in 2016. That share reached 51.76% in 2024 and eased to 47.48% in 2025. Under the mainland professionals scheme, it rose from 34.79% in 2016 to 38.12% in 2025. These bands track different applicants each year. They cannot tell us whether the same workers took pay cuts. 
+
+| Year | Private housing rental index, new leases | Median monthly employee wage |
+|---|---:|---:|
+| 2023 | 181.1 | HK$19,800 |
+| 2024 | 190.5 | HK$20,500 |
+| 2025 | 196.7 | HK$21,200 |
+
+Sources: Census and Statistics Department, [Monthly Digest, Table 8.12](../index.qmd#ref-11) and [Annual Earnings and Hours Surveys](../index.qmd#ref-12) for [2024 and 2025](../index.qmd#ref-13). The April 2026 digest marked the 2025 rental index as provisional. Wage observations refer to May–June each year. 
+
+Over these two years the rental index rose 8.6% and median wages rose 7.1%. The gap depends on the period chosen. In the final year alone, wages rose slightly faster. The index tracks new leases, while the wage survey covers individual employees. Measuring the burden on newcomers would require rent and income for the same households. 
+
+A flat in a private building might be rented or owned. Even with the housing figures above, I cannot tell which group spent more of its income on rent. 
+
+### What a rent comparison leaves out
+
+A lower monthly payment may mean sharing a flat, renting a smaller room or moving farther from work. [Leung, Yiu and Lai](../index.qmd#ref-9) describe how little flexibility some low-income tenants in subdivided units have when their income changes. Their study points to a practical question for a newcomer comparing two flats. What exactly comes with the lower rent? [@draft]
+
+For example, a flat that saves HK$2,000 a month but adds HK$60 per working day in fares leaves HK$800 of that saving after 20 days in the office. If the extra round trip takes an hour each day, the tenant also spends 20 more hours travelling. These are illustrative figures, not observed fares or rents. Someone who works remotely three days a week would face a different calculation. [@draft]
+
+## Limitations
+
+The 2021 census predates the Top Talent Pass Scheme. The [Census and Statistics Department](../index.qmd#ref-15) scheduled summary results from the 2026 census for August 2027. A neighbourhood comparison will also require compatible boundaries and measures. 
+
+Previous residence outside Hong Kong includes returning residents. The area data do not identify visa holders, measure satisfaction with work or housing, or tell us who plans to stay. The models were tested on four districts. Their errors at the Peak and in areas dominated by subsidised ownership caution against applying the results uniformly across Hong Kong. 
+
+*I asked [ChatGPT](https://chatgpt.com/) (2026) for feedback on my concerns about the timing of the census, cross-border commuting and newcomer satisfaction. It helped me distinguish what the data could show from questions for future research and draft this section.* [@draft]
+
+## Future research
+
+### Is renting in Shenzhen worth the commute?
+
+If I worked in Hong Kong and rented in Shenzhen, how much would I save after paying for the trip to work? The answer would depend on how often I crossed the border. I’d compare people with similar salaries and workplaces and ask them to keep a one-week travel diary. Alongside rent and fares, I’d record time spent travelling and waiting at the border. One more question matters to me. Would they choose the same commute again? 
+
+### What makes people want to stay?
+
+A follow-up survey could ask recent arrivals about job satisfaction, housing quality, social connections and plans to renew their visas. With appropriate permissions, I would also examine anonymised public posts about renting and commuting. I would check language-model classifications against manually coded examples in Cantonese and Mandarin, including slang and sarcasm. Online accounts can suggest survey questions, but people who post online may have different experiences from those who stay silent. 
+
+## Conclusion
+
+The contrast between Yau Ma Tei North and Tung Chung Central also appeared across the wider census. Two groups of neighbourhoods had nearly the same share of residents who had lived outside Hong Kong five years earlier, yet one group’s average monthly income was 2.6 times the other’s. 
+
+That gap is why I’d ask about rent and commuting costs in a follow-up survey. An approval tells us that someone had permission to come to Hong Kong. It leaves open whether they could afford to stay.
+
+[Explore the model results](../technical-details/supervised-learning/DSAN_5000_final_supervised.ipynb) · [Inspect the source records](../technical-details/data-collection/DSAN_5000_final_data_collection.ipynb)
